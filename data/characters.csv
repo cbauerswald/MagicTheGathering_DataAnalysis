@@ -1,0 +1,1167 @@
+proper_name,count,first_expansion,gender_calc
+Chandra,21,DOM,f
+Jace,18,XLN,m
+Teferi,17,DOM,m
+Ajani,17,M19,m
+Aang,16,TLA,m
+Cid,15,FIN,m
+Liliana,14,M19,f
+Nissa,14,WAR,f
+Vraska,12,XLN,f
+Garruk,12,ELD,m
+Ral,11,GRN,m
+Thalia,11,SLD,f
+Etali,10,RIX,m
+Tamiyo,10,WAR,f
+Nahiri,10,WAR,f
+Elesh Norn,10,NPH,f
+Kellan,10,WOE,m
+Katara,10,TLA,f
+Ghalta,9,RIX,f
+Rona,9,DOM,f
+Tezzeret,9,M19,m
+Sarkhan,9,M19,m
+Aurelia,8,GRN,f
+Niv-Mizzet,8,GRN,m
+Kaya,8,RNA,f
+Arlinn,8,WAR,f
+Kiora,8,WAR,f
+Lukka,8,IKO,m
+Vorinclex,8,KHM,m
+Jin-Gitaxias,8,NPH,m
+Sheoldred,8,NPH,f
+Kaito,8,ONE,m
+Huatli,7,XLN,f
+Karn,7,DOM,m
+Ugin,7,WAR,m
+Narset,7,WAR,f
+Sorin,7,WAR,m
+Ashiok,7,WAR,u
+Samut,7,WAR,f
+Omnath,7,M20,m
+Ayara,7,ELD,f
+Elspeth,7,THB,f
+Heliod,7,THB,m
+Nashi,7,NEO,m
+Urza,7,MH1,m
+Gut,7,HBG,f
+Sephiroth,7,FIN,m
+Toph,7,TLA,f
+Lathliss,6,M19,f
+Ob Nixilis,6,WAR,m
+Krenko,6,WAR,m
+Oko,6,ELD,m
+Fynn,6,KHM,m
+Sigarda,6,MID,f
+Tovolar,6,MID,m
+Ulamog,6,BFZ,m
+Jaheira,6,HBG,f
+Karlach,6,HBG,m
+Gale,6,HBG,m
+Viconia,6,HBG,m
+Imoen,6,HBG,f
+Lukamina,6,HBG,f
+Shadowheart,6,HBG,m
+Ambergris,6,HBG,m
+Skanos,6,HBG,
+Vhal,6,HBG,f
+Alora,6,HBG,m
+Wilson,6,HBG,m
+Rasaad,6,HBG,m
+Klement,6,HBG,u
+Lulu,6,HBG,f
+Lae'zel,6,HBG,f
+Atraxa,6,ONE,f
+Loot,6,BIG,m
+Kefka,6,FIN,m
+Zuko,6,TLA,m
+Sokka,6,TLA,m
+Squee,5,DOM,m
+Shanna,5,DOM,f
+Tatyova,5,DOM,f
+Lazav,5,GRN,m
+Judith,5,RNA,f
+Rakdos,5,RNA,m
+Tibalt,5,WAR,m
+Vivien,5,WAR,f
+Saheeli,5,WAR,f
+Mu Yanling,5,M20,f
+Kykar,5,M20,m
+Rowan,5,ELD,f
+Radha,5,M21,f
+Gonti,5,JMP,u
+Koma,5,KHM,m
+Zimone,5,STX,f
+Icingdeath,5,AFR,m
+Olivia,5,VOW,f
+Giada,5,SNC,f
+Grist,5,MH2,f
+Sarevok,5,HBG,m
+Emrakul,5,ROE,f
+Anafenza,5,KTK,f
+Mishra,5,BRO,m
+Kozilek,5,OGW,m
+Ragavan,5,MUL,m
+Sauron,5,LTR,m
+Neriv,5,TDM,
+Cloud,5,FIN,m
+Appa,5,TLA,m
+Iroh,5,TLA,m
+Gishath,4,XLN,m
+Garna,4,DOM,f
+Jodah,4,DOM,m
+Muldrotha,4,DOM,f
+Goreclaw,4,M19,u
+Nicol Bolas,4,M19,m
+Domri,4,RNA,m
+Neheb,4,WAR,m
+Kenrith,4,ELD,u
+Daxos,4,THB,m
+Tymaret,4,THB,m
+Purphoros,4,THB,m
+Renata,4,THB,f
+Calix,4,THB,m
+Polukranos,4,THB,m
+Gyruda,4,IKO,f
+Jolrael,4,M21,f
+Tinybones,4,JMP,m
+Magda,4,KHM,f
+Aegar,4,KHM,m
+Firja,4,KHM,f
+Sram,4,KLR,m
+Will,4,STX,m
+Adeline,4,MID,f
+Dennick,4,MID,m
+Katilda,4,MID,f
+Edgar,4,VOW,m
+Urabrask,4,SNC,m
+Rocco,4,SNC,u
+Sidisi,4,KTK,f
+Danitha,4,DMU,f
+Raff,4,DMU,
+Venser,4,ONE,m
+Ezuri,4,ONE,m
+Tyvar,4,ONE,m
+Taigam,4,MUL,m
+Legolas,4,LTR,m
+Gandalf,4,LTR,m
+Elrond,4,LTR,m
+Aragorn,4,LTR,m
+Faramir,4,LTR,m
+Gimli,4,LTR,m
+A-Radha,4,DMU,
+Winter,4,DSK,m
+Teval,4,TDM,
+Betor,4,TDM,
+Balamb Garden,4,FIN,m
+Cecil,4,FIN,m
+Lightning,4,FIN,m
+Yuna,4,FIN,m
+Terra,4,FIN,m
+Bumi,4,TLA,u
+Azula,4,TLA,f
+Momo,4,TLA,m
+Aang and La,4,TLA,
+Angrath,3,RIX,m
+Elenda,3,RIX,f
+Zacama,3,RIX,m
+Baird,3,DOM,m
+Danitha Capashen,3,DOM,f
+Kwende,3,DOM,m
+Tetsuko Umezawa,3,DOM,f
+Yargle,3,DOM,m
+Valduk,3,DOM,m
+Marwyn,3,DOM,f
+Jhoira,3,DOM,f
+Slimefoot,3,DOM,m
+Niambi,3,DOM,f
+Etrata,3,GRN,f
+Izoni,3,GRN,f
+Dovin,3,RNA,m
+Fblthp,3,WAR,m
+Kasmina,3,WAR,f
+Jaya,3,WAR,f
+Roalesk,3,WAR,m
+Tolsimir,3,WAR,m
+Gideon,3,WAR,m
+Yarok,3,M20,m
+Emry,3,ELD,m
+Thassa,3,THB,f
+Erebos,3,THB,m
+Nylea,3,THB,f
+Atris,3,THB,m
+Kroxa,3,THB,m
+Brokkos,3,IKO,m
+Illuna,3,IKO,f
+Nethroi,3,IKO,m
+Snapdax,3,IKO,f
+Vadrok,3,IKO,m
+Jegantha,3,IKO,m
+Kaheera,3,IKO,u
+Keruga,3,IKO,f
+Lutri,3,IKO,m
+Obosh,3,IKO,f
+Umori,3,IKO,m
+Yorion,3,IKO,m
+Zirda,3,IKO,f
+Zilortha,3,IKO,m
+Vito,3,M21,m
+Azusa,3,M21,f
+Basri,3,M21,m
+Linvala,3,JMP,f
+Talrand,3,JMP,m
+Rishkar,3,JMP,m
+Selvala,3,JMP,f
+Tazri,3,ZNR,f
+Temmet,3,AKR,m
+Valki,3,KHM,m
+Varragoth,3,KHM,m
+Toski,3,KHM,m
+Baral,3,KLR,m
+Skysovereign,3,KLR,
+Dina,3,STX,f
+Quintorius,3,STX,m
+Chatterfang,3,MH2,m
+Iymrith,3,AFR,f
+Ebondeath,3,AFR,
+Kalain,3,AFR,f
+Trelasarra,3,AFR,f
+Gisa,3,MID,f
+Ormendahl,3,MID,m
+Geralf,3,VOW,m
+Jacob Hauken,3,VOW,m
+Henrika,3,VOW,f
+Eruth,3,VOW,f
+Halana and Alena,3,VOW,
+Odric,3,VOW,m
+Krothuss,3,VOW,m
+Torens,3,VOW,m
+Norika Yamazaki,3,NEO,f
+Heiko Yamazaki,3,NEO,f
+Isshin,3,NEO,m
+Boseiju,3,NEO,m
+Titania,3,MH2,f
+Avacyn,3,AVR,f
+Laelia,3,C21,f
+Alesha,3,FRF,f
+Balmor,3,DMU,m
+Ramos,3,BRR,m
+Jor Kadeen,3,ONE,m
+Ovika,3,ONE,m
+Tekuthal,3,ONE,m
+Mondrak,3,ONE,f
+Solphim,3,ONE,f
+Zopandrel,3,ONE,f
+Drivnod,3,ONE,m
+Zada,3,MUL,f
+Skithiryx,3,MUL,m
+Pia Nalaar,3,MAT,f
+Gollum,3,LTR,m
+Frodo,3,LTR,m
+Xenagos,3,BNG,m
+Malcolm,3,LCI,m
+Trostani,3,MKM,f
+Teysa,3,MKM,f
+Vannifar,3,MKM,f
+Ashling,3,MH3,f
+Eladamri,3,MH3,m
+Kudo,3,MH3,m
+Rosheen,3,MH3,f
+K'rrik,3,MH3,m
+Lumra,3,BLB,f
+Camellia,3,BLB,f
+Kastral,3,BLB,f
+Clement,3,BLB,m
+Mabel,3,BLB,f
+Finneas,3,BLB,m
+Alania,3,BLB,f
+Surrak,3,FDN,m
+Kotis,3,TDM,
+Shiko,3,TDM,
+Ureni,3,TDM,
+Fang,3,FIN,m
+Tidus,3,FIN,m
+Ultimecia,3,FIN,m
+Clive,3,FIN,m
+Ardyn,3,FIN,m
+Ifrit,3,FIN,m
+Kavaron,3,EOE,
+Haliya,3,EOE,
+Uthros,3,EOE,
+Adagia,3,EOE,
+Alpharael,3,EOE,
+Syr Vondam,3,EOE,
+Tannuk,3,EOE,
+Evendo,3,EOE,
+Sami,3,EOE,u
+Susur Secundi,3,EOE,
+Mm'menon,3,EOE,
+Wan Shi Tong,3,TLA,m
+Suki,3,TLA,f
+Zhao,3,TLA,m
+Ozai,3,TLA,m
+Itlimoc,2,XLN,
+Zetalpa,2,RIX,f
+Nezahal,2,RIX,m
+Naban,2,DOM,m
+Tiana,2,DOM,f
+Traxos,2,DOM,m
+Lena,2,M19,f
+Sai,2,M19,m
+Emmara,2,GRN,f
+Tajic,2,GRN,m
+Teyo,2,WAR,m
+Tomik,2,WAR,m
+Davriel,2,WAR,m
+Jiang Yanggu,2,WAR,m
+Mowu,2,WAR,u
+Voja,2,TWAR,m
+Vilis,2,M20,m
+Drakuseth,2,M20,m
+Linden,2,ELD,f
+Syr Alin,2,ELD,
+Gadwick,2,ELD,m
+Syr Elenora,2,ELD,
+Rankle,2,ELD,m
+Syr Konrad,2,ELD,
+Callaphe,2,THB,f
+Thryx,2,THB,m
+Aphemia,2,THB,f
+Anax,2,THB,m
+Klothys,2,THB,f
+Athreos,2,THB,m
+Yidaro,2,IKO,m
+Kinnan,2,IKO,m
+Winota,2,IKO,f
+Yawgmoth,2,MH1,m
+Mangara,2,M21,m
+Kaervek,2,M21,m
+Mikaeus,2,JMP,m
+Drana,2,JMP,f
+Taborax,2,ZNR,m
+Moraug,2,ZNR,m
+Ashaya,2,ZNR,f
+Orah,2,ZNR,m
+Phylath,2,ZNR,m
+Halvar,2,KHM,m
+Reidane,2,KHM,f
+Valkmira,2,KHM,
+Sigrid,2,KHM,f
+Alrund,2,KHM,m
+Hakka,2,KHM,m
+Cosima,2,KHM,f
+Orvar,2,KHM,m
+Egon,2,KHM,m
+Tergrid,2,KHM,f
+Birgi,2,KHM,f
+Harnfel,2,KHM,
+Toralf,2,KHM,m
+Esika,2,KHM,f
+Jorn,2,KHM,m
+Kaldring,2,KHM,
+Kolvori,2,KHM,f
+Harald,2,KHM,m
+Kardur,2,KHM,m
+Koll,2,KHM,m
+Maja,2,KHM,f
+Narfi,2,KHM,m
+Sarulf,2,KHM,m
+Svella,2,KHM,f
+Vega,2,KHM,f
+Padeem,2,KLR,f
+Kari Zev,2,KLR,
+Kambal,2,KLR,m
+Mila,2,STX,f
+Nadaar,2,AFR,m
+Lolth,2,AFR,m
+Delina,2,AFR,f
+Zalto,2,AFR,m
+Zariel,2,AFR,m
+Varis,2,AFR,m
+Farideh,2,AFR,f
+Hama Pashar,2,AFR,f
+Minsc,2,AFR,m
+Shessra,2,AFR,m
+Volo,2,AFR,m
+Hamza,2,CMR,m
+Lier,2,MID,m
+Jadar,2,MID,m
+Jerren,2,MID,m
+Saryth,2,MID,f
+Florian,2,MID,m
+Liesa,2,MID,f
+Ludevic,2,MID,m
+Olag,2,MID,m
+Rem Karolus,2,MID,m
+Slogurk,2,MID,m
+Vadrik,2,MID,m
+Toxrill,2,VOW,m
+Anje,2,VOW,f
+Dorothea,2,VOW,f
+Grolnok,2,VOW,u
+Ao,2,NEO,m
+Kyodai,2,NEO,f
+Light-Paws,2,NEO,f
+Kairi,2,NEO,m
+Tameshi,2,NEO,m
+Hidetsugu,2,NEO,m
+Junji,2,NEO,m
+Tatsunari,2,NEO,m
+Atsushi,2,NEO,f
+Goro-Goro,2,NEO,m
+Kura,2,NEO,f
+Shigeki,2,NEO,m
+Greasefang,2,NEO,f
+Hinata,2,NEO,u
+Kotose,2,NEO,f
+Raiyuu,2,NEO,m
+Risona,2,NEO,f
+Satsuki,2,NEO,f
+Eiganjo,2,NEO,m
+Otawara,2,NEO,m
+Sokenzan,2,NEO,m
+Takenuma,2,NEO,f
+Rahilda,2,Y22,m
+Ishkanah,2,Y22,f
+Errant,2,SNC,f
+Jaxis,2,SNC,f
+Cormela,2,SNC,f
+Evelyn,2,SNC,f
+Falco Spara,2,SNC,m
+Jetmir,2,SNC,m
+Jinnie Fay,2,SNC,f
+Lagrella,2,SNC,f
+Lord Xander,2,SNC,
+Mr. Orfeo,2,SNC,
+Ognis,2,SNC,f
+Queza,2,SNC,f
+Raffine,2,SNC,f
+Rigo,2,SNC,m
+Toluz,2,SNC,f
+Ziatora,2,SNC,f
+A-Omnath,2,ZNR,
+A-Phylath,2,ZNR,
+A-Teferi,2,WAR,
+A-Lier,2,MID,
+A-Alrund,2,KHM,
+A-Hakka,2,KHM,
+A-Narfi,2,KHM,
+A-Vega,2,KHM,
+A-Nahiri,2,ZNR,
+A-Harald,2,KHM,
+A-Shessra,2,AFR,
+Ulder Ravengard,2,HBG,m
+Jon Irenicus,2,HBG,m
+Mazzy,2,HBG,f
+Kagha,2,HBG,f
+Minsc & Boo,2,HBG,
+Korlessa,2,HBG,f
+Lozhan,2,HBG,
+Raphael,2,HBG,m
+Jan Jansen,2,HBG,m
+Astarion,2,HBG,m
+Baba Lysaga,2,HBG,m
+Gorion,2,HBG,m
+Miirym,2,HBG,f
+Neera,2,HBG,f
+Tasha,2,HBG,
+Oji,2,HBG,
+Raggadragga,2,HBG,m
+A-Minsc & Boo,2,HBG,
+A-Baba Lysaga,2,HBG,
+A-Rowan,2,STX,
+A-Will,2,STX,
+A-Winota,2,IKO,
+Lagomos,2,DMU,m
+Vohar,2,DMU,m
+Najal,2,DMU,f
+Astor,2,DMU,m
+Nemata,2,DMU,m
+Stenn,2,DMU,m
+Rulik Mons,2,DMU,u
+Aron,2,DMU,m
+Elas il-Kor,2,DMU,f
+Meria,2,DMU,f
+Rith,2,DMU,f
+Nael,2,DMU,f
+Zur,2,DMU,m
+Ivy,2,DMU,m
+Zar Ojanen,2,DMU,f
+Braids,2,DMU,f
+Uurg,2,DMU,m
+Tori D'Avenant,2,DMU,f
+Tura Kennerüd,2,DMU,f
+A-Mr. Orfeo,2,SNC,
+A-Queza,2,SNC,
+Gix,2,BRO,m
+A-Raiyuu,2,NEO,
+A-Dorothea,2,VOW,
+Kethek,2,ONE,f
+Migloz,2,ONE,m
+Kemba,2,ONE,f
+Vraan,2,ONE,m
+Koth,2,ONE,m
+Karumonix,2,ONE,u
+Slobad,2,ONE,m
+Malcator,2,ONE,m
+Melira,2,ONE,f
+Geth,2,ONE,m
+Skrelv,2,ONE,m
+Ria Ivor,2,ONE,f
+Graaz,2,ONE,m
+Unctus,2,ONE,m
+Thrun,2,ONE,m
+A-Nashi,2,NEO,
+Glissa,2,MOM,f
+Lathiel,2,MUL,f
+Arixmethes,2,MUL,m
+Yedora,2,MUL,f
+Brudiclad,2,MUL,m
+Grimgrin,2,MUL,m
+Juri,2,MUL,m
+Horobi,2,MUL,u
+Seizan,2,MUL,m
+Reyav,2,MUL,m
+Imoti,2,MUL,f
+Ephara,2,MOM,f
+Marchesa,2,MOM,f
+Jirina,2,MAT,f
+Merry,2,LTR,
+Boromir,2,LTR,m
+Pippin,2,LTR,
+The Balrog,2,LTR,
+Éowyn,2,LTR,m
+Sméagol,2,LTR,
+Talion,2,WOE,u
+Ruby,2,WOE,f
+Itzquinth,2,LCI,m
+Breeches,2,LCI,m
+Chimil,2,LCI,f
+Pantlaza,2,LCC,m
+A-Saheeli,2,BRO,
+A-Rulik Mons,2,DMU,
+A-Zar Ojanen,2,DMU,
+A-Tatyova,2,DMU,
+A-Nael,2,DMU,
+A-Uurg,2,DMU,
+A-Karn,2,DMU,
+Ezrim,2,MKM,m
+Agrus Kos,2,MKM,m
+Delney,2,MKM,u
+Kylox,2,MKM,m
+Anzrag,2,MKM,m
+Alquist Proft,2,MKM,m
+Yarus,2,MKM,m
+Massacre Girl,2,MKM,f
+Kraum,2,OTJ,m
+Bruse Tarl,2,OTJ,m
+Bonny Pall,2,OTJ,f
+Lilah,2,OTJ,f
+Pearl-Ear,2,MH3,f
+Genku,2,MH3,m
+Phlage,2,MH3,m
+Shilgengar,2,MH3,m
+Skoa,2,MH3,m
+Arna Kennerüd,2,MH3,f
+Phelia,2,MH3,f
+Breya,2,MH3,f
+Herigast,2,MH3,m
+Nadu,2,MH3,u
+Coram,2,M3C,m
+Jyoti,2,M3C,m
+Omo,2,M3C,u
+Azlask,2,M3C,m
+Satya,2,M3C,m
+Cayth,2,M3C,f
+Ulalek,2,M3C,m
+Zoraline,2,BLB,f
+Dragonhawk,2,BLB,m
+Hugs,2,BLB,m
+Baylen,2,BLB,m
+Glarb,2,BLB,m
+Beza,2,BLB,m
+Kitsa,2,BLB,f
+Helga,2,BLB,f
+Wick,2,BLB,m
+Maha,2,BLB,m
+Gev,2,BLB,m
+Vren,2,BLB,m
+Ygra,2,BLB,m
+Eluge,2,BLB,m
+Muerra,2,BLB,f
+Ishai,2,BLC,f
+Victor,2,DSK,m
+Kona,2,DSK,f
+Niko,2,DSK,u
+Toby,2,DSK,m
+Marvin,2,DSK,u
+Valgavoth,2,DSK,m
+Rip,2,DSK,f
+Arahbo,2,FDN,m
+Zul Ashur,2,FDN,
+Lathril,2,FDN,f
+A-Nadu,2,MH3,
+Urborg,2,PIO,m
+Aatchik,2,DFT,f
+Caradora,2,DFT,f
+Mimeoplasm,2,DFT,m
+Hazoret,2,DFT,f
+Kolodin,2,DFT,
+Mendicant Core,2,DFT,
+Sita Varma,2,DFT,f
+Vnwxt,2,DFT,
+Far Fortune,2,DFT,f
+Sab-Sunen,2,DFT,f
+Captain Howler,2,DFT,
+Redshift,2,DFT,
+Daretti,2,DFT,m
+Oviya,2,DFT,f
+Ketramose,2,DFT,m
+Zahur,2,DFT,m
+Zurgo,2,TDM,m
+Felothar,2,TDM,
+Omega,2,FIN,m
+Gogo,2,FIN,m
+Joshua,2,FIN,m
+Kain,2,FIN,m
+Zodiark,2,FIN,m
+Midgar,2,FIN,u
+Vanille,2,FIN,m
+Raubahn,2,FIN,m
+Jidoor,2,FIN,m
+Kuja,2,FIN,m
+Vaan,2,FIN,m
+Emet-Selch,2,FIN,m
+Jill,2,FIN,m
+Eden,2,FIN,m
+Ultima,2,FIN,m
+Venat,2,FIN,m
+Jenova,2,FIN,m
+Noctis,2,FIN,m
+Lindblum,2,FIN,m
+Gilgamesh,2,FIN,m
+Stiltzkin,2,FIN,m
+Tellah,2,FIN,m
+Firion,2,FIN,m
+Torgal,2,FIN,m
+Squall,2,FIN,m
+Zanarkand,2,FIN,u
+Sin,2,FIN,m
+Ishgard,2,FIN,u
+Zidane,2,FIN,m
+Golbez,2,FIN,m
+Jecht,2,FIN,m
+Dion,2,FIN,m
+Najeela,2,FCA,f
+Bahamut,2,FIN,m
+Hydaelyn,2,FIN,m
+Shiva,2,FIN,f
+Ragnarok,2,FIN,m
+Shinryu,2,FIN,m
+Hades,2,FIN,m
+Phoenix,2,FIN,f
+Trance Kuja,2,FIN,m
+Tifa,2,FIC,
+G'raha Tia,2,FIC,
+Y'shtola,2,FIC,
+Celes,2,FIC,m
+Sothera,2,EOE,
+Dyadrine,2,EOE,
+Ragost,2,EOE,
+Xu-Ifit,2,EOE,
+Nia,2,OM1,m
+Viggo,2,OM1,
+Surris,2,OM1,
+Greensleeves,2,DMC,m
+Mai,2,TLA,f
+Hei Bai,2,TLA,m
+Koh,2,TLA,m
+Ty Lee,2,TLA,f
+Yue,2,TLA,f
+Jet,2,TLA,m
+Lo and Li,2,TLA,u
+Adanto,1,XLN,
+Mavren Fein,1,XLN,f
+Kopala,1,XLN,m
+Azcanta,1,XLN,
+Tishana,1,XLN,f
+Vona,1,XLN,f
+Tetzimoc,1,RIX,m
+Azor,1,RIX,m
+Atzal,1,RIX,
+Kumena,1,RIX,m
+Metzali,1,RIX,
+Evra,1,DOM,m
+Shalai,1,DOM,f
+Teshar,1,DOM,m
+Naru Meha,1,DOM,f
+Slinn Voda,1,DOM,m
+Zahid,1,DOM,m
+Josu Vess,1,DOM,m
+Kazarov,1,DOM,m
+Torgaar,1,DOM,u
+Urgoros,1,DOM,m
+Whisper,1,DOM,f
+Grunn,1,DOM,m
+Multani,1,DOM,m
+Adeliz,1,DOM,f
+Aryel,1,DOM,f
+Hallar,1,DOM,m
+Raff Capashen,1,DOM,
+Arcades,1,M19,m
+Chromium,1,M19,m
+Palladia-Mors,1,M19,f
+Vaevictis Asmadi,1,M19,m
+Lavinia,1,RNA,f
+Zegana,1,RNA,f
+Ilharg,1,WAR,u
+Feather,1,WAR,f
+Storrev,1,WAR,m
+Sephara,1,M20,f
+Atemsis,1,M20,u
+Gargos,1,M20,m
+Kaalia,1,M20,f
+Kethis,1,M20,m
+Golos,1,M20,m
+Rienne,1,M20,f
+Syr Carah,1,ELD,
+Torbran,1,ELD,m
+Syr Faren,1,ELD,
+Yorvo,1,ELD,m
+Grumgully,1,ELD,m
+Alela,1,ELD,f
+Chulane,1,ELD,m
+Korvold,1,ELD,m
+Syr Gwyn,1,ELD,
+Taranika,1,THB,f
+Alirios,1,THB,m
+Dalakos,1,THB,m
+Kunoros,1,THB,m
+Siona,1,THB,f
+Uro,1,THB,m
+Kogla,1,IKO,m
+Chevill,1,IKO,m
+Rielle,1,IKO,f
+Ayula,1,MH1,f
+Barrin,1,M21,m
+Gadrak,1,M21,m
+Subira,1,M21,f
+Rin and Seri,1,M21,u
+Inniaz,1,JMP,f
+Ormos,1,JMP,f
+Kels,1,JMP,f
+Muxus,1,JMP,u
+Sethron,1,JMP,m
+Zurzoth,1,JMP,u
+Isamaru,1,JMP,m
+Kira,1,JMP,f
+Emeria,1,ZNR,f
+Charix,1,ZNR,m
+Sea Gate,1,ZNR,
+Agadeem,1,ZNR,
+Shatterskull,1,ZNR,
+Turntimber,1,ZNR,
+Akiri,1,ZNR,f
+Grakmaw,1,ZNR,m
+Kaza,1,ZNR,f
+Verazol,1,ZNR,m
+Yasharn,1,ZNR,u
+Zagras,1,ZNR,m
+Zareth San,1,ZNR,m
+Unesh,1,AKR,m
+Razaketh,1,AKR,m
+Hapatra,1,AKR,f
+Yahenni,1,KLR,u
+Oviya Pashiri,1,KLR,f
+Depala,1,KLR,f
+Rashmi,1,KLR,f
+Lonis,1,MH2,m
+Sythis,1,MH2,f
+Zabaz,1,MH2,m
+Mavinda,1,STX,f
+Blex,1,STX,m
+Extus,1,STX,m
+Jadzi,1,STX,f
+Kianne,1,STX,f
+Imbraham,1,STX,m
+Plargg,1,STX,m
+Augusta,1,STX,f
+Shaile,1,STX,f
+Embrose,1,STX,m
+Uvilda,1,STX,f
+Nassari,1,STX,u
+Valentin,1,STX,m
+Lisette,1,STX,f
+Killian,1,STX,m
+Rootha,1,STX,f
+Codie,1,STX,m
+Aeve,1,MH2,m
+Chainer,1,MH2,m
+Grazilaxx,1,AFR,m
+Orcus,1,AFR,m
+Targ Nar,1,AFR,m
+Xanathar,1,AFR,m
+Freyalise,1,J21,f
+Kuro,1,CHK,m
+Naomi,1,NEO,f
+Oglor,1,Y22,m
+Gutmorn,1,Y22,m
+Gitrog,1,Y22,u
+Luxior,1,SNC,m
+Hanna,1,INV,f
+Iona,1,ZEN,f
+Tourach,1,MH2,m
+Yavimaya,1,MH2,m
+Wyll,1,HBG,m
+Kardum,1,HBG,m
+Prosper,1,HBG,m
+Calim,1,HBG,m
+Oyaminartok,1,HBG,f
+Kalitas,1,OGW,m
+Darigaaz,1,Y23,m
+Arvad,1,Y23,m
+Reezug,1,Y23,m
+Comet,1,UNF,m
+Tocasia,1,BRO,f
+Gwenna,1,BRO,f
+Argoth,1,BRO,m
+Hajar,1,BRO,m
+Harbin,1,BRO,m
+Myrel,1,BRO,u
+Loran,1,BRO,f
+Hurkyl,1,BRO,f
+Ashnod,1,BRO,f
+Feldon,1,BRO,m
+Drafna,1,BRO,m
+Tawnos,1,BRO,m
+Liberator,1,BRO,m
+Crucias,1,Y23,
+Jarsyl,1,Y23,m
+Raddic,1,Y23,m
+Richlau,1,Y23,m
+Rusko,1,Y23,m
+Nykthos,1,THS,
+Rhuk,1,ONE,m
+Rothga,1,Y23,m
+Arek,1,Y23,f
+Gyox,1,Y23,f
+Vexyr,1,Y23,m
+Gisela,1,SIR,f
+Bruna,1,SIR,f
+Hanweir,1,SIR,m
+Ulrich,1,SIR,m
+Brisela,1,SIR,u
+Ozolith,1,MOM,m
+Orthion,1,MOM,m
+Realmbreaker,1,MOM,m
+Caetus,1,MOM,m
+Aetherwing,1,MOM,
+Fear,1,LTR,m
+Now for Wrath,1,LTR,
+Galadriel,1,LTR,f
+Meneldor,1,LTR,m
+Denethor,1,LTR,m
+Erkenbrand,1,LTR,m
+Grishnákh,1,LTR,m
+Grond,1,LTR,m
+Mauhúr,1,LTR,m
+Sharkey,1,LTR,
+Butterbur,1,LTR,u
+Shadowfax,1,LTR,m
+Lotho,1,LTR,m
+Saradoc,1,LTR,m
+Andúril,1,LTR,m
+Quickbeam,1,LTR,
+Sting,1,LTR,m
+Bill Ferny,1,LTR,m
+Arwen,1,LTR,f
+Shagrat,1,LTR,m
+Éomer,1,LTR,m
+Shelob,1,LTR,f
+Glóin,1,LTR,m
+Strider,1,LTR,
+Goldberry,1,LTR,m
+Landroval,1,LTR,m
+Glorfindel,1,LTR,m
+Aragorn and Arwen,1,LTR,m
+Fangorn,1,LTR,m
+Théoden,1,LTR,m
+Witch-king,1,LTR,m
+Bilbo,1,LTR,m
+Gothmog,1,LTR,m
+Obzedat,1,GTC,u
+Yenna,1,WOE,f
+Syr Armont,1,WOE,
+Lord Skitter,1,WOE,
+Syr Ginger,1,WOE,
+Goddric,1,WOE,f
+Johann,1,WOE,m
+Troyan,1,WOE,m
+Obyra,1,WOE,f
+Imodane,1,WOE,f
+Ash,1,WOE,f
+Greta,1,WOE,f
+Neva,1,WOE,f
+Totentanz,1,WOE,m
+Cerise,1,Y24,f
+Hex,1,Y24,m
+Uchbenbak,1,LCI,m
+Ojer Axonil,1,LCI,
+Aclazotz,1,LCI,m
+Abuelo,1,LCI,m
+Nicanzil,1,LCI,f
+Captain Storm,1,LCI,
+Matzalantli,1,LCI,
+Ojer Kaslem,1,LCI,
+Akawalli,1,LCI,m
+Kutzil,1,LCI,f
+Akal Pakal,1,LCI,f
+Ojer Pakpatiq,1,LCI,
+Ojer Taq,1,LCI,
+Inti,1,LCI,m
+Anim Pakal,1,LCI,f
+Tecutlan,1,LCI,u
+Admiral Brass,1,LCC,
+Clavileño,1,LCC,m
+Xolatoyac,1,LCC,m
+Kamachal,1,Y24,m
+Tan Jolom,1,Y24,m
+A-Urza,1,BRO,
+A-Mishra,1,BRO,
+Duskmantle,1,RAV,m
+Ixidor,1,ONS,m
+Melek,1,MKM,m
+Veko,1,Y24,m
+Furgul,1,Y24,m
+Annie Flash,1,OTJ,f
+Vadmir,1,OTJ,m
+Ghired,1,OTJ,m
+Fortune,1,OTJ,
+Taii Wakeen,1,OTJ,f
+Calamity,1,OTJ,m
+Obeka,1,OTJ,f
+Doc Aurlock,1,OTJ,
+Jem Lightfoote,1,OTJ,f
+Satoru,1,OTJ,m
+The Gitrog,1,OTJ,
+Roxanne,1,OTJ,m
+Wylie Duke,1,OTJ,m
+Miriam,1,OTJ,f
+Vial Smasher,1,OTJ,f
+Jolene,1,OTJ,f
+Ertha Jo,1,OTJ,f
+Eriette,1,OTJ,f
+Bristly Bill,1,OTJ,m
+Stella Lee,1,OTC,f
+Yuma,1,OTC,m
+Jessie Zane,1,Y24,m
+Grenzo,1,Y24,m
+Albiorix,1,Y24,m
+Vona de Iedo,1,Y24,f
+Bria,1,BLB,f
+Byrke,1,BLB,m
+Ink-Eyes,1,BLC,f
+Flubs,1,BLC,m
+Kwain,1,BLC,m
+Derevi,1,BLC,f
+Buxton,1,Y25,m
+Indris,1,Y25,u
+Euru,1,Y25,m
+Altanak,1,DSK,m
+Arabella,1,DSK,f
+Stay Hidden,1,DSK,
+Norin,1,DSK,m
+Primo,1,TDSK,
+Ethrimik,1,Y25,m
+Effie,1,Y25,f
+Dwynen,1,FDN,f
+Ayli,1,FDN,f
+Cleon,1,J25,
+Nazar,1,J25,
+Evereth,1,J25,
+Rev,1,J25,f
+Cynette,1,J25,f
+Thurid,1,J25,f
+Urdnan,1,J25,m
+General Kreat,1,J25,
+Brimaz,1,J25,m
+Averna,1,J25,m
+Gorex,1,J25,m
+Dionus,1,J25,
+Rionya,1,J25,f
+Slinza,1,J25,
+Qala,1,J25,m
+Sutina,1,J25,
+Plagon,1,J25,
+Ozox,1,J25,m
+Neerdiv,1,J25,
+Ivora,1,J25,
+Psemilla,1,J25,m
+Pol Jamaar,1,J25,
+Aphelia,1,J25,
+Gornog,1,J25,
+Brigone,1,J25,f
+Fumulus,1,J25,
+Taeko,1,J25,
+Anep,1,J25,
+Tasigur,1,PIO,m
+Pharika,1,PIO,f
+Kruphix,1,PIO,m
+Kytheon,1,PIO,
+Mogis,1,PIO,m
+Iroas,1,PIO,m
+Keranos,1,PIO,m
+Phenax,1,PIO,m
+Ruric Thar,1,PIO,m
+Karametra,1,PIO,f
+Lagorin,1,DFT,
+Sundial,1,DFT,m
+Caelorna,1,DFT,f
+Kalakscion,1,DFT,f
+Tyrox,1,DFT,m
+Terrian,1,DFT,u
+Hashaton,1,DRC,
+Arius,1,Y25,
+Sala,1,Y25,m
+Tsagan,1,Y25,
+Elsha,1,TDC,f
+Shiko and Narset,1,TDC,
+Eshki,1,TDC,
+Lam,1,Y25,m
+Xho Cai,1,Y25,
+Treno,1,FIN,m
+Rosa,1,FIN,m
+Guadosalam,1,FIN,m
+Ashe,1,FIN,m
+Garnet,1,FIN,m
+Exdeath,1,FIN,m
+Xande,1,FIN,m
+Vector,1,FIN,m
+Shantotto,1,FIN,m
+Insomnia,1,FIN,m
+Rabanastre,1,FIN,m
+Beatrix,1,FIN,m
+Choco,1,FIN,m
+Giott,1,FIN,m
+Gohn,1,FIN,m
+Garland,1,FIN,m
+Gongaga,1,FIN,u
+Ultros,1,FIN,m
+Sharlayan,1,FIN,m
+Minwu,1,FIN,m
+Quina,1,FIN,m
+Rydia,1,FIN,m
+Windurst,1,FIN,m
+Matoya,1,FIN,m
+Baron,1,FIN,m
+Inalla,1,FCA,f
+Godo,1,FCA,m
+Thrasios,1,FCA,m
+Yuriko,1,FCA,f
+Yiazmat,1,FIN,u
+World Champion,1,FIN,f
+Neo Exdeath,1,FIN,m
+Chaos,1,FIN,m
+Dawnsire,1,EOE,
+Szarel,1,EOC,
+Hearthhull,1,EOC,
+Kilo,1,EOC,
+Inspirit,1,EOC,
+Axavar,1,Y25,
+Val,1,Y25,m
+Vv'viza,1,Y25,
+Candela,1,Y25,
+Thendar,1,Y25,
+Carlo,1,OM1,m
+Kivni,1,OM1,
+Kavaero,1,OM1,
+Desecrex,1,OM1,
+Yera and Oski,1,OM1,
+Orris,1,OM1,
+Makdee and Itla,1,OM1,
+Chizak,1,OM1,
+Kumonosu,1,OM1,
+Fizik,1,OM1,
+Zan,1,OM1,m
+Vazin,1,OM1,
+Darval,1,OM1,
+Neach,1,OM1,
+Wekhdu,1,OM1,
+Janai and Hoppy,1,OM1,
+Demera,1,OM1,
+Olx,1,OM1,
+Cren,1,OM1,
+Kazuo,1,OM1,
+Wrench,1,OM1,
+Crash,1,OM1,
+Basil,1,OM1,u
+Error-9,1,OM1,
+Ozor,1,OM1,
+Borys,1,OM1,
+Luis,1,OM1,m
+Goro Rel,1,OM1,
+Nu and Sumi,1,OM1,
+Tearle,1,OM1,
+Merata,1,OM1,
+Qoneus,1,OM1,
+Zora,1,OM1,f
+Kraza,1,OM1,
+Tethex,1,OM1,
+Rishei,1,OM1,
+Lazlo,1,OM1,
+Arala,1,OM1,
+Nill,1,OM1,
+Argyr,1,OM1,
+Xecau,1,OM1,
+Rizna,1,OM1,
+Dreadfang,1,OM1,
+Goben,1,OM1,
+Bayo,1,OM1,
+Ruzic,1,OM1,
+Belion,1,OM1,
+Alenni,1,OM1,
+Alessos and Pras,1,OM1,
+Uharis,1,OM1,
+Kephon,1,OM1,
+Scorvus Ames,1,OM1,
+Kroble,1,OM1,
+Cam and Farrik,1,OM1,
+Withar,1,OM1,
+Druneth,1,OM1,
+Brako,1,OM1,
+Tarantusk,1,OM1,
+Gloria,1,OM1,
+Margot,1,OM1,
+Lorthos,1,OMB,f
+Alibou,1,OMB,u
+Fleem,1,OM1,
+A-Sorin,1,M20,
+Rofellos,1,UDS,m
+Leovold,1,UMA,m
+Torsten,1,DMC,m
+Teo,1,TLA,m
+Joo Dee,1,TLA,f
+The Boulder,1,TLA,m
+Long Feng,1,TLA,m
+Hama,1,TLA,f
+Jeong Jeong,1,TLA,m
+Haru,1,TLA,m
+June,1,TLA,f
+Professor Zei,1,TLA,
+Flopsie,1,TLA,m
+The Mechanist,1,TLA,
+Hakoda,1,TLA,m
+Diaochan,1,TLE,
+Valakut,1,TLE,
+Chong and Lily,1,TLE,
+Tui and La,1,TLE,
+Bosco,1,TLE,m
+Avatar Kyoshi,1,TLE,
+Smellerbee,1,TLE,m
+The Duke,1,TLE,m
+Avatar Roku,1,TLE,
+Nyla,1,TLE,m
+Moku,1,TLE,m
+Pipsqueak,1,TLE,m
+Longshot,1,TLE,m
+Lita,1,TLE,
